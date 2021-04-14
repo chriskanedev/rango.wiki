@@ -1,7 +1,7 @@
 The following steps are intended for Windows. The setup for Unix-based systems may be slightly different.
 ## Prerequisites
 1. Ensure that you have a version of [Python 3](https://www.python.org/downloads/) installed - preferably the latest version. Just make sure that your environment has at least a Python 3.5, as the latest versions of Django are not compatible with older versions of Python 3.
-2. Ensure that you have a suitable IDE installed. The recommended IDE for this project is [PyCharm Community](https://www.jetbrains.com/pycharm/download/).
+2. Ensure that you have a suitable IDE installed. The recommended IDE for this project is [JetBrains PyCharm](https://www.jetbrains.com/pycharm/download/).
 3. Clone the [GitHub repository](https://github.com/chriskanedev/rango).
 
 ## Setup Guide
