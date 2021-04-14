@@ -1,12 +1,11 @@
-# Setting up the Development Environment for this project
 The following steps are intended for Windows. The setup for Unix-based systems may be slightly different.
 ## Prerequisites
 1. Ensure that you have a version of [Python 3](https://www.python.org/downloads/) installed - preferably the latest version. Just make sure that your environment has at least a Python 3.5, as the latest versions of Django are not compatible with older versions of Python 3.
-2. Ensure that you have a suitable IDE installed. The reccomended IDE for this project is [PyCharm Community](https://www.jetbrains.com/pycharm/download/).
+2. Ensure that you have a suitable IDE installed. The recommended IDE for this project is [PyCharm Community](https://www.jetbrains.com/pycharm/download/).
 3. Clone the [GitHub repository](https://github.com/chriskanedev/rango).
 
 ## Setup Guide
 1. Open a terminal prompt and navigate to the repository which you have cloned from the [GitHub repository](https://github.com/chriskanedev/rango). Replace `User` with the username for your Windows account. Just make sure that you `cd` into the correct directory where the repository is. For example:
 `cd C:\Users\User\Documents\GitHub\rango`
 2. Using `pip`, install `virtualenv` which is a package for managing virtual environments in Python.
-`py -m pip install --user virtualenv`. If on running this command succesfully, you get a `not on PATH` warning, then add the directory shown to the PATH environment variable.
+`py -m pip install --user virtualenv`. If on running this command successfully, you get a `not on PATH` warning, then add the directory shown to the PATH environment variable.
