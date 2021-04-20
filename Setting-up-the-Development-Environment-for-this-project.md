@@ -9,6 +9,5 @@ The following steps are intended for Windows. The setup for Unix-based systems m
 `cd C:\Users\User\Documents\GitHub\rango`
 2. Using `pip`, install `virtualenv` which is a package for managing virtual environments in Python.
 `py -m pip install --user virtualenv`. Note: If on running this command successfully, you get a `not on PATH` warning, then add the directory shown to the [`PATH` environment variable](https://www.architectryan.com/2018/03/17/add-to-the-path-on-windows-10/).
-3. Create the new virtual environment: `mkvirtualenv rangoenv`.
-4. Initialise the virual environment: `py -m venv rangoenv`.
-5. Activate the virtual environment: `.\rangoenv\Scripts\activate`. You should now see the name of the virtual environment `(rangoenv)` to the left of the working directory in the terminal. 
+3. Create the virtual environment: `py -m venv rangoenv`.
+4. Activate the virtual environment: `.\rangoenv\Scripts\activate`. You should now see the name of the virtual environment `(rangoenv)` to the left of the working directory in the terminal. 
