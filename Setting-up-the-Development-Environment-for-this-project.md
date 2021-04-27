@@ -1,4 +1,5 @@
 The following steps are intended for Windows. The setup for Unix-based systems may be slightly different.
+
 If you're returning to an already setup environment, just follow step 4 in the Setup Guide to activate it.
 ## Prerequisites
 1. Ensure that you have a version of [Python 3](https://www.python.org/downloads/) installed - preferably the latest version. Just make sure that your environment has at least a Python 3.5, as the latest versions of Django are not compatible with older versions of Python 3.
@@ -12,3 +13,4 @@ If you're returning to an already setup environment, just follow step 4 in the S
 `py -m pip install --user virtualenv`. Note: If on running this command successfully, you get a `not on PATH` warning, then add the directory shown to the [`PATH` environment variable](https://www.architectryan.com/2018/03/17/add-to-the-path-on-windows-10/).
 3. Create the virtual environment: `py -m venv rangoenv`.
 4. Activate the virtual environment: `.\rangoenv\Scripts\activate`. You should now see the name of the virtual environment `(rangoenv)` to the left of the working directory in the terminal. 
+***
